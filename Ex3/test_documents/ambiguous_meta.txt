@@ -1,0 +1,47 @@
+Network Meta-Analysis of Antidepressant Efficacy: A Systematic Review of 62 Randomized Trials
+
+Authors: Lindqvist HJ, Santos MR, Yoshida YK, Park SH
+
+Published in: The Lancet Psychiatry, Volume 10, Issue 3, March 2023
+DOI: 10.1016/S2215-0366(23)00094-8
+
+---
+
+BACKGROUND
+
+Which antidepressants are most effective and best tolerated for major depressive
+disorder (MDD) in adults? We conducted a systematic review and network meta-analysis
+to compare 21 antidepressants against each other and placebo.
+
+METHODS
+
+We searched PubMed, Embase, and Cochrane CENTRAL for double-blind RCTs published
+between January 1980 and December 2022. Eligible trials enrolled adults with MDD
+and compared any antidepressant to placebo or another antidepressant for at least
+8 weeks. Of 4,412 records screened, 62 RCTs met inclusion criteria, comprising
+14,892 patients randomized across all eligible studies.
+
+Primary outcome: response (≥50% reduction in HDRS score). Secondary outcome:
+acceptability (dropout due to adverse events). Network meta-analysis was performed
+using a Bayesian random-effects model with weakly informative priors.
+
+No new patient data was collected. This review used only published aggregate data
+from existing trials.
+
+RESULTS
+
+Escitalopram and sertraline showed the best balance of efficacy and tolerability.
+Response rate ORs vs placebo: escitalopram 1.48 (95% CrI: 1.34-1.63), sertraline
+1.44 (95% CrI: 1.30-1.59). Tricyclics showed higher efficacy but poorer tolerability.
+Heterogeneity was moderate (I² = 31%).
+
+CONCLUSIONS
+
+Escitalopram and sertraline are recommended first-line antidepressants based on the
+best available evidence. Clinician and patient preference should guide selection among
+these agents.
+
+---
+
+FUNDING: No direct funding. Authors report no conflicts of interest.
+PRISMA CHECKLIST: Available as supplementary material.

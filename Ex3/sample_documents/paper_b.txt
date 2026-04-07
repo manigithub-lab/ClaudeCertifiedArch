@@ -1,0 +1,57 @@
+FlashSparse: Efficient Sparse Attention for Long-Document Transformers
+
+Rahul Patel, Lisa Chen, Mohammad Al-Hassan
+
+[PREPRINT — Under review at NeurIPS 2024. No DOI assigned.]
+Submitted to arXiv: March 2024 | arXiv ID: 2403.12847
+
+---
+
+SUMMARY
+
+We present FlashSparse, a novel sparse attention mechanism that reduces the quadratic memory
+complexity of standard transformer attention to O(n log n) while maintaining competitive
+performance on long-document understanding benchmarks.
+
+---
+
+BACKGROUND
+
+Standard self-attention requires O(n^2) memory with respect to sequence length, making it
+impractical for documents exceeding 8,192 tokens. Existing sparse attention methods such as
+Longformer and BigBird achieve efficiency through fixed sparsity patterns, but sacrifice
+performance on tasks requiring global context. FlashSparse introduces a learned sparsity pattern
+that preserves full attention for semantically dense regions while applying aggressive
+sparsification to less informative token regions.
+
+---
+
+APPROACH
+
+FlashSparse was trained from scratch on a filtered subset of publicly available web text
+containing documents exceeding 16K tokens. We evaluated the model on three long-document
+benchmarks: SCROLLS, LongBench, and QuALITY, at sequence lengths ranging from 4K to 128K tokens.
+
+The sparsity pattern is learned end-to-end via a differentiable top-k selection mechanism
+applied per attention head. No handcrafted sparsity rules are used.
+
+---
+
+RESULTS
+
+- FlashSparse achieves 94.2% of full-attention performance on SCROLLS at 32K context length.
+- Memory usage is reduced by 73% at 64K context compared to standard full attention.
+- Inference latency is reduced by 4.2x on 128K token sequences.
+- Performance degrades gracefully beyond training length (tested up to 256K tokens).
+- On QuALITY (multiple-choice QA over long narratives), FlashSparse outperforms BigBird by 3.1
+  points while using 40% less memory.
+
+---
+
+NOTES
+
+FlashSparse does not involve human subjects and collects no personal data. This is a systems
+paper — no IRB approval required. The authors declare no competing interests. Code and model
+weights will be released upon acceptance.
+
+This manuscript has not been peer reviewed. The arXiv ID (2403.12847) is not a DOI.

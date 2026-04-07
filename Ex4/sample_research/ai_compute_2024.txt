@@ -1,0 +1,49 @@
+Stanford HAI - Artificial Intelligence Index Report 2024
+Published: April 2024
+Source: https://aiindex.stanford.edu/report/
+
+AI COMPUTE TRENDS AND MODEL SCALING: 2024 ANALYSIS
+
+TRAINING COMPUTE GROWTH:
+Training compute for frontier AI models has approximately doubled every 6 months since 2020,
+representing a significant acceleration beyond the historical Moore's Law pace of doubling
+every 24 months. This 4x acceleration reflects both improved hardware (H100 GPUs vs. A100s)
+and expanded cluster sizes.
+
+KEY FINDINGS:
+
+1. GPT-4 training (2023) required an estimated 1e25 floating point operations (FLOPs),
+   roughly 10x the compute used to train GPT-3.5. Training cost is estimated at $78-100
+   million based on cloud compute pricing.
+
+2. The number of organizations capable of training frontier-scale models expanded from
+   3 in 2020 to 17 in 2023, driven by cloud infrastructure investment and open-source
+   tooling reducing the barrier to entry.
+
+3. Inference costs have fallen approximately 100x since mid-2021, driven by hardware
+   improvements (specialized inference chips), software optimization (quantization, KV
+   caching), and competitive market dynamics among cloud providers.
+
+4. Energy consumption: Training a single large language model comparable to GPT-4 emits
+   approximately 500 tonnes of CO2 equivalent, comparable to 500 round-trip transatlantic
+   flights. Total AI industry electricity consumption reached ~100 TWh in 2023.
+
+5. Open-source model capabilities have narrowed the gap with proprietary systems: as of
+   early 2024, the best open-source models (LLaMA-3 70B) perform within 15% of GPT-4 on
+   standard benchmarks, compared to a 40%+ gap in 2022.
+
+INVESTMENT TRENDS:
+Private AI investment reached $91.9 billion globally in 2023, a 20% decline from the
+$103 billion peak in 2022, but concentrated in fewer, larger deals (average deal size
+increased 34%). Infrastructure (chips, data centers, cloud) attracted 47% of total
+AI investment.
+
+BENCHMARK PERFORMANCE:
+AI systems surpassed human performance on standardized image recognition in 2015, reading
+comprehension in 2018, and most medical image diagnosis tasks by 2023. Language understanding
+benchmarks (MMLU, HellaSwag) now show AI performance at or above average human expert level.
+
+REGULATORY CONTEXT:
+As of 2024, 60+ countries have introduced AI-related legislation or policy frameworks,
+up from 1 in 2016. The EU AI Act (2024) is the first comprehensive AI governance framework
+with legal force, creating new compliance requirements for high-risk AI systems.

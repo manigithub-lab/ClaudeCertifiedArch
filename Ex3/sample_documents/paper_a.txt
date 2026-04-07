@@ -1,0 +1,52 @@
+TITLE: Social Media Use, Sleep Quality, and Mental Health Outcomes in Adolescents: A Longitudinal Study
+
+AUTHORS: Jennifer K. Martinez, David R. Thompson, Priya Nair, Samuel O. Adeyemi
+
+JOURNAL: Journal of Adolescent Health
+VOLUME: 72(4), pp. 512-521
+DOI: 10.1016/j.jadohealth.2023.04.018
+PUBLISHED: 2023
+
+---
+
+ABSTRACT
+
+Background: Adolescent social media use has increased dramatically over the past decade,
+coinciding with rising rates of anxiety and depression in this age group. However, longitudinal
+evidence examining the mechanisms linking social media use to mental health outcomes remains limited.
+
+Methods: We conducted a longitudinal cohort study using data from the AdolescentHealth_Survey_2022,
+a nationally representative sample of 847 adolescents aged 13-17 years followed over 18 months.
+Social media use was assessed via device-level screen time logging. Sleep quality was measured
+using the Pittsburgh Sleep Quality Index (PSQI). Mental health outcomes included the PHQ-8
+(depression) and GAD-7 (anxiety) scales, administered at 6-month intervals.
+
+Results: After adjusting for sociodemographic covariates, each additional hour of daily social
+media use was associated with a 0.31-point increase in PHQ-8 scores (95% CI: 0.18-0.44, p<0.001)
+and a 0.27-point increase in GAD-7 scores (95% CI: 0.14-0.40, p<0.001). Sleep quality partially
+mediated these relationships, accounting for 38% of the total effect on depression outcomes and
+31% of the total effect on anxiety outcomes.
+
+Conclusions: Longitudinal data support a dose-response relationship between social media use and
+adolescent mental health. Sleep disruption is a significant mediating pathway. Interventions
+targeting bedtime social media use may be particularly effective.
+
+---
+
+METHODS (EXPANDED)
+
+Participants were recruited from 12 public schools across four geographic regions. Informed consent
+was obtained from both adolescents and a parent or guardian. Participants with pre-existing clinical
+diagnoses were retained in the sample but their diagnoses were included as covariates. Attrition
+over 18 months was 8.4% (n=71), with no differential attrition by baseline social media use quartile.
+
+Screen time data was validated against self-report using a subsample of n=120 participants who wore
+wrist accelerometers for 4-week periods.
+
+---
+
+FUNDING: National Institute of Mental Health (R01MH112456)
+
+DATASET: AdolescentHealth_Survey_2022 (publicly available at https://data.adolescenthealth.org/AHS22)
+
+DATA AVAILABILITY: De-identified dataset available upon reasonable request to the corresponding author.

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Secrets & machine-local
+.env.local
+*.key
+*.pem
+secrets/
+CLAUDE.local.md
+.claude/settings.local.json
+
+# System-generated logs (auto-generated telemetry)
+ai_sdlc_metrics_logs/
+.config/
+
+# Internal planning (not part of published material)
+Plans/
+
+# Build artifacts
+dist/
+build/

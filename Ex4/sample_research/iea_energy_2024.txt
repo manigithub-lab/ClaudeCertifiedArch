@@ -1,0 +1,42 @@
+International Energy Agency - World Energy Outlook 2024
+Published: January 15, 2024
+Source: https://www.iea.org/reports/world-energy-outlook-2024
+
+GLOBAL RENEWABLE ENERGY CAPACITY: 2023 REVIEW
+
+Global renewable energy capacity expanded by 45% in 2023, adding a record 510 GW of new
+capacity. This represents the largest single-year addition in the history of the energy
+transition, driven primarily by a dramatic acceleration in solar photovoltaic deployment.
+
+KEY FINDINGS:
+
+1. Solar photovoltaic accounted for 320 GW of new installations, representing 63% of all
+   new renewable capacity added in 2023. China alone contributed 217 GW of new solar capacity.
+
+2. Wind power additions reached 120 GW globally, with offshore wind contributing 18 GW —
+   a record for the offshore sector. Europe accounted for 12 GW of new offshore capacity.
+
+3. Total renewable capacity now exceeds 3,400 GW globally, up from approximately 2,340 GW
+   at end-2022. Renewables now account for 38% of global installed electricity capacity.
+
+4. Offshore wind investment reached $65 billion in 2023, representing a 22% increase over 2022.
+
+5. Emerging markets and developing economies contributed 62% of new renewable additions,
+   with India adding 18 GW and Brazil adding 11 GW.
+
+METHODOLOGY NOTE:
+IEA figures include all grid-connected renewable installations with capacity ≥ 1 MW,
+plus aggregated small-scale rooftop solar reported by member countries. Financial close
+dates are used as the reference date for capacity additions.
+
+PROJECTIONS:
+The IEA projects 2024 additions will reach 550-600 GW as manufacturing capacity for solar
+panels continues to expand and auction pipelines materialize. The 2030 target of tripling
+global renewable capacity from 2022 levels (to approximately 7,000 GW) appears achievable
+on current trajectories.
+
+CONTEXT:
+This growth trajectory is consistent with the IEA's Net Zero Emissions by 2050 scenario,
+which requires renewable capacity additions to average 1,000+ GW per year through 2030.
+The current pace, while record-breaking, still falls short of this requirement by roughly
+half, indicating significant acceleration is still needed.

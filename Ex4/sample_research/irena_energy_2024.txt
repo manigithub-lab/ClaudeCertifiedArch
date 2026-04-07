@@ -1,0 +1,49 @@
+International Renewable Energy Agency - Renewable Power Statistics 2024
+Published: March 22, 2024
+Source: https://www.irena.org/publications/2024/Mar/Renewable-power-generation-costs-in-2023
+
+GLOBAL RENEWABLE CAPACITY ANALYSIS: 2023
+
+IRENA's comprehensive assessment of global renewable energy deployment shows that renewable
+energy capacity grew by 38% in 2023, with 430 GW of new installations coming online during
+the calendar year. This figure reflects IRENA's stricter accounting methodology and differs
+from some other industry estimates.
+
+KEY FINDINGS:
+
+1. Solar photovoltaic additions totalled 285 GW in 2023, representing 66% of new renewable
+   capacity. IRENA's figure excludes off-grid installations below 1 MW threshold and
+   unverified self-reported national statistics from six member states.
+
+2. Wind additions reached 106 GW globally. Offshore wind contributed 16 GW. IRENA uses
+   commissioning dates (when plants begin commercial operation) rather than financial close
+   dates, which shifts some capacity between reporting years.
+
+3. Total confirmed global renewable capacity stands at 3,290 GW as of December 31, 2023,
+   a 15% increase from IRENA's 2022 figure of 2,858 GW.
+
+4. Offshore wind investment: IRENA estimates approximately $58 billion in 2023, based on
+   actual project completion values rather than committed pipeline figures.
+
+5. Developing economies contributed an estimated 58% of additions using IRENA's verified data.
+
+METHODOLOGY NOTE:
+IRENA's figures differ from IEA and BloombergNEF estimates for several systematic reasons:
+- IRENA excludes distributed generation below 1 MW
+- IRENA uses commissioning dates, not financial close dates
+- IRENA applies stricter verification standards to self-reported national data
+- Some countries' statistics are revised downward after independent verification
+
+These methodological differences typically produce IRENA estimates 10-20% lower than IEA
+estimates for the same period. Both methodologies are valid; the difference reflects what
+is being measured, not inaccuracy.
+
+COST TRENDS (separate finding, not in dispute):
+The levelized cost of electricity (LCOE) from utility-scale solar PV fell to a global
+weighted average of $0.044/kWh in 2023, a 90% reduction since 2010. Onshore wind LCOE
+reached $0.033/kWh, now competitive with or cheaper than any fossil fuel alternative in
+most markets.
+
+PROJECTIONS:
+IRENA projects 2024 additions of 480-530 GW based on verified project pipelines and
+manufacturing capacity data.

@@ -1,0 +1,37 @@
+Cognitive Load and Task-Switching Performance in Remote Work Environments
+
+Chen LW, Nakamura T, Okafor SE
+
+Status: Received 14 November 2022; Revised 18 January 2023;
+        Accepted 3 February 2023; Available online 1 March 2023
+
+Journal of Applied Cognitive Psychology, Vol. 45, Issue 2 (2023), pp. 88-104
+https://doi.org/10.1002/acp.4112
+
+---
+
+ABSTRACT
+
+This study examined the relationship between remote work schedule types and cognitive
+task-switching performance in knowledge workers. Using a validated dual-task paradigm
+administered online, we measured reaction times and error rates during switching scenarios.
+A total of 312 full-time remote workers were recruited through LinkedIn and Prolific Academic.
+Participants were randomized to structured schedule (n=104), flexible schedule (n=108),
+or hybrid (n=100) conditions.
+
+Results showed a significant main effect of schedule type on task-switching costs
+(F(2, 309) = 14.3, p < 0.001). Structured schedules were associated with 18% lower
+task-switching costs compared to flexible schedules (Cohen's d = 0.52). Working memory
+capacity moderated this relationship (beta = -0.18, p = 0.03).
+
+CONCLUSIONS
+
+Remote workers with structured daily schedules outperformed those with flexible schedules
+on cognitive tasks requiring frequent context-switching. These findings have implications
+for organizational policy on remote work arrangements.
+
+---
+
+DATASET: CognitivWorkPerf_2022 (pre-registered at OSF: osf.io/8xyz3; data available upon request)
+FUNDING: Social Sciences and Humanities Research Council (SSHRC-435-2021-0192)
+CONFLICTS OF INTEREST: None declared.

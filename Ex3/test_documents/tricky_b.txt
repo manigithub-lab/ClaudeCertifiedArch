@@ -1,0 +1,43 @@
+The Effect of Mindfulness Meditation on Academic Stress and GPA:
+A Randomized Controlled Trial
+
+Authors: Dr. Sarah E. Whitfield-Kowalski, Prof. James T. O'Brien III, Mei-Ling Zhang PhD
+
+Published in: Mindfulness (2023) 14:2891-2905
+DOI: 10.1007/s12671-023-02198-4
+
+---
+
+BACKGROUND
+
+Academic stress is a leading cause of mental health deterioration in undergraduate students.
+Mindfulness-based stress reduction (MBSR) has shown promise in clinical populations, but
+evidence in academic settings remains limited.
+
+METHODS
+
+This was a pre-registered, parallel-group randomized controlled trial. Participants (n=187
+undergraduate students, ages 18-26, 64.2% female) were recruited from three universities
+between September and November 2022. Eligibility required full-time enrollment and no
+current mindfulness practice. Participants were randomized 1:1 to an 8-week MBSR program
+(n=94) or a waitlist control condition (n=93).
+
+Primary outcome: Perceived Stress Scale (PSS-10) at 8-week follow-up.
+Secondary outcome: official GPA obtained from university registrar records.
+
+RESULTS
+
+At follow-up, MBSR participants showed significantly lower PSS scores (M=18.2, SD=4.1)
+compared to controls (M=22.7, SD=5.3; t(185)=6.12, p<0.001, d=0.89). GPA improvement
+was 0.21 grade points in MBSR vs 0.08 in controls (p=0.048). Effect sizes were in the
+medium-to-large range for stress outcomes.
+
+CONCLUSIONS
+
+An 8-week MBSR program meaningfully reduced perceived academic stress and modestly improved
+GPA. Results support wider adoption of mindfulness programs in university wellness services.
+
+---
+
+FUNDING: University Wellbeing Research Initiative (UWR-2022-094)
+DATA AVAILABILITY: De-identified data and analysis code available at https://osf.io/zt9rk

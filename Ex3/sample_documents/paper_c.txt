@@ -1,0 +1,59 @@
+Machine Learning Approaches in Medical Image Segmentation: A Systematic Review (2018-2023)
+
+Authors: Sophia van der Berg, Antoine Mercier, Yuki Tanaka, Carlos Vega-Hernandez
+
+Published in: Medical Image Analysis
+DOI: 10.1016/j.media.2023.102891
+Volume: 89, Article 102891
+Published: September 2023
+
+---
+
+ABSTRACT
+
+Medical image segmentation is a critical step in clinical workflows for disease diagnosis,
+treatment planning, and surgical guidance. Deep learning methods, particularly convolutional
+neural networks (CNNs) and more recently vision transformers, have dramatically improved
+segmentation accuracy over classical approaches. This systematic review synthesizes findings
+from 203 peer-reviewed studies published between 2018 and 2023, examining architectural
+choices, training strategies, evaluation metrics, and clinical translation challenges.
+
+---
+
+METHODOLOGY
+
+We conducted a systematic literature search following PRISMA guidelines across PubMed,
+IEEE Xplore, and Scopus. Search terms combined medical imaging modalities (MRI, CT, ultrasound,
+histopathology) with segmentation methodology terms. Of 1,847 candidate studies identified,
+203 met inclusion criteria after screening for methodology rigor, reporting standards, and
+clinical relevance.
+
+This review collects and synthesizes published findings only. No original data was collected.
+No human subjects were involved in this review. IRB approval was not required.
+
+---
+
+KEY FINDINGS
+
+1. U-Net variants remain the dominant architecture (67% of reviewed studies), but
+   transformer-based methods show superior performance when training sets exceed 500 annotated cases.
+
+2. Data augmentation strategies vary widely across studies; mix-up and CutMix show the most
+   consistent improvements across imaging modalities.
+
+3. Only 12% of reviewed studies report performance on external validation datasets, raising
+   concerns about generalizability and clinical translation readiness.
+
+4. Class imbalance handling is underreported — 42% of studies do not specify their strategy,
+   making cross-study comparison unreliable.
+
+5. Multi-organ segmentation benchmarks show a performance plateau on standard datasets,
+   suggesting a need for more challenging and clinically diverse evaluation protocols.
+
+---
+
+FUNDING: European Research Council (ERC-STG-2021-MEDICAL-ML)
+
+CONFLICTS OF INTEREST: None declared.
+
+SUPPLEMENTARY MATERIAL: Full list of reviewed studies available at doi.org/10.1016/j.media.2023.102891.s1

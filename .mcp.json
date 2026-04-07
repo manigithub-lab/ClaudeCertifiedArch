@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "project-docs": {
+      "description": "Read-only access to project documentation",
+      "type": "stdio",
+      "command": "node",
+      "args": ["node_modules/@modelcontextprotocol/server-filesystem/dist/index.js", "docs/"],
+      "disabled": false
+    },
+    "project-sqlite": {
+      "description": "SQLite database for the current project",
+      "type": "stdio",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-sqlite", "${PROJECT_DB_PATH}"],
+      "env": {
+        "PROJECT_DB_PATH": "${PROJECT_DB_PATH}"
+      },
+      "disabled": false
+    }
+  }
+}
